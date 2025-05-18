@@ -18,7 +18,13 @@ After select the possible viral sequences, the global alignment with large datab
 
 ## 3. Taxonomic Characterization
 The results of BLASTx are collected, and the match species is compared with the databases of:
+
 1) NCBI Taxonomy;
 2) ICTV Master Species List;
+
 This search may return Phylum, Class, Order, Family, Genus, Species and Scientific name of the subject viral sequence.
+
+## 4. Conserved Domains Analysis 
+To further characterize viral sequences, the analysis of conserved regions is necessary to ensure the results and better characterize sequences of possible novel viruses. The HMM model chosen to realize this task is `Pfam`, and as a complementary information, a database of functional annotation of Pfam conserved regions is also used in this analysis.
+
 

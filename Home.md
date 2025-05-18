@@ -7,7 +7,7 @@ ViralQuest is a pipeline for viral identification and characterization in DNA an
 ## 1. Select viral sequences
 ViralQuest is a pipeline driven to efficiently search viral sequences in a file, it's possible use a raw FASTA file of an assembled sample and align all the sequences at once against a large database, but this step takes a lot of time, energy and computer processing. ViralQuest uses some strategies to select possible viral sequences in a sample to reduce time and increase efficiency in the process. This strategies are based in:
 
-1) Sequence align - It's possible to align sequences with an small databases of viral proteins, like `RefSeq Viral Release`, to select all sequences with some similarity with viral proteins via BLASTx algothm;
+1) Sequence align - It's possible to align sequences with a small databases of viral proteins, like `RefSeq Viral Release`, to select all sequences with some similarity with viral proteins via BLASTx algothm;
 
 2) Hidden Markov Models - Viral clusters that contain protein information of viral conserved regions. They are pre-created models (`RVDB`, `VFAM` and `eggNOG Viral OGs`) that can be compared with aminoacid data to search some similiraty throught HMMER algorithm;
 

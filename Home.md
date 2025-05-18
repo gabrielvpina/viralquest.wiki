@@ -9,7 +9,7 @@ ViralQuest is a pipeline driven to efficiently search viral sequences in a file,
 
 1) Sequence align - It's possible to align sequences with a small databases of viral proteins, like `RefSeq Viral Release`, to select all sequences with some similarity with viral proteins via BLASTx algothm;
 
-2) Hidden Markov Models - Viral clusters that contain protein information of viral conserved regions. They are pre-created models (`RVDB`, `VFAM` and `eggNOG Viral OGs`) that can be compared with aminoacid data to search some similiraty throught HMMER algorithm;
+2) Hidden Markov Models - Viral clusters that contain protein information of viral conserved regions. They are pre-created models (`RVDB`, `VFAM` and `eggNOG Viral OGs`) that can be compared with aminoacid data to search some similiraty through HMMER algorithm;
 
 In summary, ViralQuest align the sequences to a minor database of viral characterized proteins and predict the possible Open Reading Frames (ORFs) of all sequences and compare then with a HMM models that contain viral conserved regions. This two results combined can increase the efficient search of viral elements in a FASTA file. 
 

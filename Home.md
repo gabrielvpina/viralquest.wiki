@@ -2,7 +2,7 @@ Welcome to the ViralQuest wiki!
 
 ViralQuest is a pipeline for viral identification and characterization in DNA and RNA samples, it uses a FASTA file of input (not FASTQ) and returns all the information about viral sequences in it. 
 
-# Basiscs steps in ViralQuest
+# Basics steps in ViralQuest
 
 ## 1. Select viral sequences
 You can use an FASTA file of an assembled sample of DNA or RNA and align all the sequences at once, but this step takes a lot of time, energy and computer processing. ViralQuest uses some strategies to select possible viral sequences in a sample to reduce time and increase efficiency in the process. This strategies are based in:

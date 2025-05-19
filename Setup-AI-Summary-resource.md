@@ -4,6 +4,10 @@ ViralQuest has support for LLM models locally alocated or via API keys for Googl
 
 To a local LLM support, [Ollama](https://ollama.com/) is used to create the interface between the model and the code. In our tests, the smallest model that provided acceptable performance was `qwen3:4b`. Therefore, we recommend using this model as a minimum requirement for running this type of analysis. Here some steps to install Ollama in your local machine.
 
+## Graphics Card
+
+It's possible to run Local LLM Ollama models via CPU, but the process takes much more time than a GPU. To run Ollama `qwen3:4b` model it's necessary at least 4Gb of VRAM, to `DeepSeek-R1:7b` 8Gb are required.  
+
 # Install Ollama locally
 
 You can download by script via Ollama [site](https://ollama.com/), with this script:
@@ -36,7 +40,7 @@ After that, the ollama will be running in the background of your system and now 
 
 # Pull and Run LLM models
 
-With Ollama installed and running in your machine, download a model from Ollama, we will pull the model `qwen3:4b`
+With Ollama installed and running in your machine, download a model from Ollama, we will pull the model `qwen3:8b`
 ```
 ollama pull qwen3:8b
 ```

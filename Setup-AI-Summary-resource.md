@@ -4,7 +4,7 @@ ViralQuest has support for LLM models locally alocated or via API keys for Googl
 
 To a local LLM support, [Ollama](https://ollama.com/) is used to create the interface between the model and the code. In our tests, the smallest model that provided acceptable performance was `qwen3:4b`. Therefore, we recommend using this model as a minimum requirement for running this type of analysis. Here some steps to install Ollama in your local machine.
 
-## Install Ollama
+# Install Ollama locally
 
 You can download by script via Ollama [site](https://ollama.com/), with this script:
 ```
@@ -22,26 +22,34 @@ tar -xzvf ollama-linux-amd64.tgz
 /bin/ollama 
 ```
 
-Another method is via Anaconda instalation:
+Another method is Anaconda installation:
 ```
 conda install conda-forge::ollama
 ```
 
-In this two methods, after install Ollama, is required running the background service in your system.
+In this two methods, after install Ollama, is required running the background service in your system (this command is not necessary via Ollama script installation).
 ```
 ollama serve &
 ```
 
-After that, the ollama will be running in the backgroundo of your system and now it's possible pull and run our local LLM models.
+After that, the ollama will be running in the background of your system and now it's possible pull and run our local LLM models.
 
-## Pull and Run LLM models
+# Pull and Run LLM models
 
 With Ollama installed and running in your machine, download a model from Ollama, we will pull the model `qwen3:4b`
 ```
-ollama pull qwen3:4b
+ollama pull qwen3:8b
 ```
 
 After the download, run the model:
 ```
-ollama run qwen3:4b
+ollama run qwen3:8b
 ```
+
+# Install Pip modules
+
+The integration of Ollama service and ViralQuest occurs via Langchain module, the required pip packages to support Ollama models are:
+```
+pip install langchain langchain-core langchain-ollama langchain-openai langchain-anthropic langchain-google-genai 
+```
+With this Requirements installed, it's possible to run LLMs to support ViralQuest Analysis.

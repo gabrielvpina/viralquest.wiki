@@ -35,7 +35,7 @@ In this two methods, after install Ollama, is required running the background se
 ```
 ollama serve &
 ```
-> ⚠️ Sometimes the `ollama serve &` command do not works well if you log out from the server. It's necessary run the command, log out of the server and sign in again to test if the service it's still online. If not, you can run `nohup ollama serve & >> nohup.out` to create a log file of 'ollama serve' and fix the problem with disconection after log out.
+> ⚠️ Sometimes the `ollama serve &` command do not works well if you log out from your user in the linux server. It's necessary run the command, log out of the server and sign in again to test if the service it's still online. If not, you can run `nohup ollama serve & >> nohup.out` to create a log file of 'ollama serve' and fix the problem with disconection after log out.
 
 After that, the ollama will be running in the background of your system and now it's possible pull and run our local LLM models.
 

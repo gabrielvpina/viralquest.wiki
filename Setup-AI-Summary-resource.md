@@ -1,0 +1,3 @@
+# Introduction
+
+ViralQuest has support for LLM models locally alocated or via API keys for Google Gemini, ChatGPT and Claude support. The AI Summary is the junction of the BLAST, Taxonomy and HMM Conserved Domains results with the correspondent viral Families and Order accordly to [ICTV](https://ictv.global/) (International Committee on Taxonomy of Viruses) and [ViralZone](https://viralzone.expasy.org/).  

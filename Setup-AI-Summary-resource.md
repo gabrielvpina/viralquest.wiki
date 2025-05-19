@@ -1,3 +1,47 @@
 # Introduction
 
 ViralQuest has support for LLM models locally alocated or via API keys for Google Gemini, ChatGPT and Claude support. The AI Summary is the junction of the BLAST, Taxonomy and HMM Conserved Domains results with the correspondent viral Families and Order accordly to [ICTV](https://ictv.global/) (International Committee on Taxonomy of Viruses) and [ViralZone](https://viralzone.expasy.org/).  
+
+To a local LLM support, [Ollama](https://ollama.com/) is used to create the interface between the model and the code. In our tests, the smallest model that provided acceptable performance was `qwen3:4b`. Therefore, we recommend using this model as a minimum requirement for running this type of analysis. Here some steps to install Ollama in your local machine.
+
+## Install Ollama
+
+You can download by script via Ollama [site](https://ollama.com/), with this script:
+```
+curl -fsSL https://ollama.com/install.sh | sh
+```
+This script only works with sudo permission. In case you do not have the permission, it's possible download the binary version of Ollama via [GitHub](https://github.com/ollama/ollama/releases):
+```
+# Download Ollama binary
+wget https://github.com/ollama/ollama/releases/download/v0.7.0/ollama-linux-amd64.tgz
+
+# extract the file 
+tar -xzvf ollama-linux-amd64.tgz
+
+# after that, execute the binary
+/bin/ollama 
+```
+
+Another method is via Anaconda instalation:
+```
+conda install conda-forge::ollama
+```
+
+In this two methods, after install Ollama, is required running the background service in your system.
+```
+ollama serve &
+```
+
+After that, the ollama will be running in the backgroundo of your system and now it's possible pull and run our local LLM models.
+
+## Pull and Run LLM models
+
+With Ollama installed and running in your machine, download a model from Ollama, we will pull the model `qwen3:4b`
+```
+ollama pull qwen3:4b
+```
+
+After the download, run the model:
+```
+ollama run qwen3:4b
+```

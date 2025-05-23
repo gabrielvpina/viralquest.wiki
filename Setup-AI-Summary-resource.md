@@ -14,7 +14,7 @@ You can download by script via Ollama [site](https://ollama.com/), with this scr
 ```
 curl -fsSL https://ollama.com/install.sh | sh
 ```
-This script only works with sudo permission. In case you do not have the permission, it's possible download the binary version of Ollama via [GitHub](https://github.com/ollama/ollama/releases):
+Also, it's possible download the binary version of Ollama via [GitHub](https://github.com/ollama/ollama/releases):
 ```
 # Download Ollama binary
 wget https://github.com/ollama/ollama/releases/download/v0.7.0/ollama-linux-amd64.tgz

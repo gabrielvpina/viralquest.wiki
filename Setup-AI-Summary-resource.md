@@ -55,7 +55,7 @@ ollama run qwen3:8b
 
 The integration of Ollama service and ViralQuest occurs via Langchain module, the required pip packages to support Ollama models are:
 ```
-pip install langchain langchain-core langchain-ollama langchain-openai langchain-anthropic langchain-google-genai 
+pip install langchain langchain-core langchain-ollama langchain-openai langchain-anthropic langchain-google-genai ollama
 ```
 With this Requirements installed, it's possible to run LLMs to support ViralQuest Analysis.
 

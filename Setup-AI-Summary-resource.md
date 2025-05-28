@@ -58,3 +58,7 @@ The integration of Ollama service and ViralQuest occurs via Langchain module, th
 pip install langchain langchain-core langchain-ollama langchain-openai langchain-anthropic langchain-google-genai 
 ```
 With this Requirements installed, it's possible to run LLMs to support ViralQuest Analysis.
+
+# LLM Summary with Google API
+
+It's possible to use Google gemini API in Free tier to classify and create a summarization. Go to `https://aistudio.google.com`, and click in `Get API Key` and "create API key". After that, an API key should be provided and the model name normally is `gemini-2.0-flash` for a free tier of use.

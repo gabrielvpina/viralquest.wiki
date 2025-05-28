@@ -61,4 +61,4 @@ With this Requirements installed, it's possible to run LLMs to support ViralQues
 
 # LLM Summary with Google API
 
-It's possible to use Google gemini API in Free tier to classify and create a summarization. Go to `https://aistudio.google.com`, and click in `Get API Key` and "create API key". After that, an API key should be provided and the model name normally is `gemini-2.0-flash` for a free tier of use.
+It's possible to use Google gemini API in Free tier to classify and create a summarization. Go to [Google AI Studio](https://aistudio.google.com), and click in `Get API Key` and "create API key". After that, an API key should be provided and the model name normally is `gemini-2.0-flash` for a free tier of use.

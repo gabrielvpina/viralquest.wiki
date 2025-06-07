@@ -4,15 +4,15 @@ ViralQuest has support for LLM models locally alocated or via API keys for Googl
 
 To a local LLM support, [Ollama](https://ollama.com/) is used to create the interface between the model and the code. In our tests, the smallest model that provided acceptable performance was `qwen3:4b`. Therefore, we recommend using this model as a minimum requirement for running this type of analysis. Here some steps to install Ollama in your local machine.
 
+## Graphics Card
+
+It's possible to run Local LLM Ollama models via CPU, but the process takes much more time than a GPU. To run Ollama `qwen3:4b` model it's necessary at least 4Gb of VRAM, to `DeepSeek-R1:7b` 8Gb are required.  
+
 
 # LLM Summary with Google API
 
 It's possible to use Google gemini API in Free tier to classify and create a summarization. Go to [Google AI Studio](https://aistudio.google.com), and click in `Get API Key` and "create API key". After that, an API key should be provided and the model name normally is `gemini-2.0-flash` for a free tier of use.
 Get the API Key and copy to use in the `--api-key` argument of ViralQuest pipeline. 
-
-## Graphics Card
-
-It's possible to run Local LLM Ollama models via CPU, but the process takes much more time than a GPU. To run Ollama `qwen3:4b` model it's necessary at least 4Gb of VRAM, to `DeepSeek-R1:7b` 8Gb are required.  
 
 # Install Ollama locally
 
